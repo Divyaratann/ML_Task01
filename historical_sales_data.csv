@@ -1,0 +1,61 @@
+Order Date,Sales,Profit,Quantity,Category,Sub-Category,Region,Segment,Year,Month,Quarter,Season,IsHolidaySeason
+2017-11-08,261.96,41.91,2,Furniture,Bookcases,South,Consumer,2017,11,4,Fall,0
+2017-11-08,731.94,219.58,3,Furniture,Chairs,South,Consumer,2017,11,4,Fall,0
+2017-06-12,14.62,6.87,2,Office Supplies,Labels,West,Corporate,2017,6,2,Summer,0
+2015-10-11,957.58,-383.03,5,Furniture,Tables,South,Consumer,2015,10,4,Fall,0
+2015-10-11,22.37,2.52,2,Office Supplies,Storage,South,Consumer,2015,10,4,Fall,0
+2014-11-21,48.86,14.17,7,Furniture,Furnishings,West,Consumer,2014,11,4,Fall,1
+2014-11-21,1706.18,85.31,4,Furniture,Tables,West,Consumer,2014,11,4,Fall,1
+2014-11-21,2.54,-0.56,2,Office Supplies,Binders,West,Consumer,2014,11,4,Fall,1
+2014-11-21,665.88,13.32,6,Office Supplies,Appliances,West,Consumer,2014,11,4,Fall,1
+2014-11-21,91.96,27.59,2,Furniture,Chairs,West,Consumer,2014,11,4,Fall,1
+2014-11-21,4.98,0.87,3,Office Supplies,Paper,West,Consumer,2014,11,4,Fall,1
+2014-11-21,104.85,20.97,3,Office Supplies,Storage,West,Consumer,2014,11,4,Fall,1
+2014-11-21,48.51,9.7,3,Furniture,Furnishings,West,Consumer,2014,11,4,Fall,1
+2014-11-21,18.504,-5.55,2,Office Supplies,Binders,West,Consumer,2014,11,4,Fall,1
+2014-11-21,957.58,-383.03,5,Furniture,Tables,West,Consumer,2014,11,4,Fall,1
+2014-11-21,665.88,13.32,6,Office Supplies,Appliances,West,Consumer,2014,11,4,Fall,1
+2014-11-21,91.96,27.59,2,Furniture,Chairs,West,Consumer,2014,11,4,Fall,1
+2014-11-21,4.98,0.87,3,Office Supplies,Paper,West,Consumer,2014,11,4,Fall,1
+2014-11-21,104.85,20.97,3,Office Supplies,Storage,West,Consumer,2014,11,4,Fall,1
+2014-11-21,48.51,9.7,3,Furniture,Furnishings,West,Consumer,2014,11,4,Fall,1
+2016-01-15,1199.97,359.99,3,Technology,Phones,West,Home Office,2016,1,1,Winter,0
+2016-01-15,1799.99,539.99,1,Technology,Copiers,West,Home Office,2016,1,1,Winter,0
+2016-01-15,59.99,17.99,2,Technology,Accessories,West,Home Office,2016,1,1,Winter,0
+2016-01-15,2799.99,839.99,1,Technology,Machines,West,Home Office,2016,1,1,Winter,0
+2016-01-15,1199.97,359.99,3,Technology,Phones,West,Home Office,2016,1,1,Winter,0
+2016-01-15,1799.99,539.99,1,Technology,Copiers,West,Home Office,2016,1,1,Winter,0
+2016-01-15,59.99,17.99,2,Technology,Accessories,West,Home Office,2016,1,1,Winter,0
+2016-01-15,2799.99,839.99,1,Technology,Machines,West,Home Office,2016,1,1,Winter,0
+2016-01-15,1199.97,359.99,3,Technology,Phones,West,Home Office,2016,1,1,Winter,0
+2016-01-15,1799.99,539.99,1,Technology,Copiers,West,Home Office,2016,1,1,Winter,0
+2017-03-20,261.96,41.91,2,Furniture,Bookcases,East,Consumer,2017,3,1,Spring,0
+2017-03-20,731.94,219.58,3,Furniture,Chairs,East,Consumer,2017,3,1,Spring,0
+2017-03-20,14.62,6.87,2,Office Supplies,Labels,East,Consumer,2017,3,1,Spring,0
+2017-03-20,957.58,-383.03,5,Furniture,Tables,East,Consumer,2017,3,1,Spring,0
+2017-03-20,22.37,2.52,2,Office Supplies,Storage,East,Consumer,2017,3,1,Spring,0
+2017-03-20,48.86,14.17,7,Furniture,Furnishings,East,Consumer,2017,3,1,Spring,0
+2017-03-20,1706.18,85.31,4,Furniture,Tables,East,Consumer,2017,3,1,Spring,0
+2017-03-20,2.54,-0.56,2,Office Supplies,Binders,East,Consumer,2017,3,1,Spring,0
+2017-03-20,665.88,13.32,6,Office Supplies,Appliances,East,Consumer,2017,3,1,Spring,0
+2017-03-20,91.96,27.59,2,Furniture,Chairs,East,Consumer,2017,3,1,Spring,0
+2017-07-15,261.96,41.91,2,Furniture,Bookcases,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,731.94,219.58,3,Furniture,Chairs,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,14.62,6.87,2,Office Supplies,Labels,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,957.58,-383.03,5,Furniture,Tables,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,22.37,2.52,2,Office Supplies,Storage,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,48.86,14.17,7,Furniture,Furnishings,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,1706.18,85.31,4,Furniture,Tables,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,2.54,-0.56,2,Office Supplies,Binders,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,665.88,13.32,6,Office Supplies,Appliances,Central,Corporate,2017,7,3,Summer,0
+2017-07-15,91.96,27.59,2,Furniture,Chairs,Central,Corporate,2017,7,3,Summer,0
+2017-12-10,261.96,41.91,2,Furniture,Bookcases,East,Home Office,2017,12,4,Winter,1
+2017-12-10,731.94,219.58,3,Furniture,Chairs,East,Home Office,2017,12,4,Winter,1
+2017-12-10,14.62,6.87,2,Office Supplies,Labels,East,Home Office,2017,12,4,Winter,1
+2017-12-10,957.58,-383.03,5,Furniture,Tables,East,Home Office,2017,12,4,Winter,1
+2017-12-10,22.37,2.52,2,Office Supplies,Storage,East,Home Office,2017,12,4,Winter,1
+2017-12-10,48.86,14.17,7,Furniture,Furnishings,East,Home Office,2017,12,4,Winter,1
+2017-12-10,1706.18,85.31,4,Furniture,Tables,East,Home Office,2017,12,4,Winter,1
+2017-12-10,2.54,-0.56,2,Office Supplies,Binders,East,Home Office,2017,12,4,Winter,1
+2017-12-10,665.88,13.32,6,Office Supplies,Appliances,East,Home Office,2017,12,4,Winter,1
+2017-12-10,91.96,27.59,2,Furniture,Chairs,East,Home Office,2017,12,4,Winter,1

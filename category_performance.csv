@@ -1,0 +1,14 @@
+Category,Sub-Category,Total_Sales,Total_Profit,Total_Quantity,Order_Count,Profit_Margin
+Furniture,Bookcases,1047.84,167.64,8,4,16.0
+Furniture,Chairs,3387.5600000000004,1016.2700000000001,22,9,30.0
+Furniture,Furnishings,292.46,76.08,34,6,26.01
+Furniture,Tables,11612.62,-1573.9099999999999,41,9,-13.55
+Office Supplies,Appliances,3329.4,66.6,30,5,2.0
+Office Supplies,Binders,28.664,-7.790000000000001,10,5,-27.18
+Office Supplies,Labels,58.48,27.48,8,4,46.99
+Office Supplies,Paper,9.96,1.74,6,2,17.47
+Office Supplies,Storage,299.18,52.019999999999996,14,6,17.39
+Technology,Accessories,119.98,35.98,4,2,29.99
+Technology,Copiers,5399.97,1619.97,3,3,30.0
+Technology,Machines,5599.98,1679.98,2,2,30.0
+Technology,Phones,3599.91,1079.97,9,3,30.0
